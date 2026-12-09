@@ -1,0 +1,18 @@
+If you take two independent, normally distributed random variables with zero mean and equal variance—like the east-west and north-south components of wind velocity—and calculate the overall magnitude of the resulting vector, the distance follows a **Rayleigh distribution**.
+
+Named after the British physicist Lord Rayleigh, who encountered it while studying acoustics in the late 19th century, this continuous probability distribution is defined strictly for non-negative values. Because it models the length of a random two-dimensional vector, it appears regularly across applied science and engineering: from characterizing wind speeds and ocean wave heights, to modeling multipath fading in wireless communications and background noise in magnetic resonance imaging.
+
+In this tutorial, you will see how the Rayleigh distribution is derived from the standard normal distribution, examine its probability density and cumulative distribution functions, and work through its key properties and practical applications.
+
+
+## Applications
+
+Because the Rayleigh distribution models the magnitude of a random two-dimensional vector, it tends to show up wherever directional components are combined into a single overall measurement. If you work in—or are studying—any of the following fields, you are likely to encounter it in practice:
+
+* **Meteorology and Renewable Energy:** Wind velocity is naturally broken down into orthogonal east-west and north-south components. When those components behave as independent normal variables, the resulting wind speed follows a Rayleigh distribution—making it a standard model for wind turbine site assessments and energy yield forecasting.
+* **Oceanography and Marine Engineering:** The heights of ocean waves in a given sea state are frequently modeled using the Rayleigh distribution, helping engineers estimate extreme wave conditions when designing ships and offshore structures.
+* **Wireless Communications and Signal Processing:** In urban or indoor environments where a radio signal bounces off multiple surfaces before reaching a receiver, the resulting amplitude of the fluctuating signal—known as Rayleigh fading—is described directly by this distribution.
+* **Medical Imaging:** In magnetic resonance imaging (MRI), background noise in magnitude images arises from combining real and imaginary signal components, causing regions without tissue signal to follow a Rayleigh distribution.
+* **Reliability Engineering and Ballistics:** It is used to model component lifetimes when failure rates increase linearly over time, as well as radial error distributions around a target when horizontal and vertical deviations are independent and normally distributed.
+
+In short, whether you are a student building up your foundation in probability theory, a data analyst modeling physical measurements, or an engineer working with noisy signals, understanding the Rayleigh distribution gives you a direct way to connect two-dimensional normal variation to real-world magnitudes.
