@@ -31,3 +31,42 @@ The R community hasn't just provided tools for *doing* the work; it has built to
 
 [R programming for the SDGs](https://www.google.com/search?q=https://www.youtube.com/watch%3Fv%3DuC96jN_F4qI)
 This video provides a practical overview of how the R community and its data visualization capabilities can be leveraged to track and communicate progress on Sustainable Development Goals.
+
+--------------
+
+
+This updated slide focuses on 8 specific goals where the R community provides high-impact, direct technical solutions. A key highlight is the use of the `gfwr` package for marine science, showcasing how R bridges the gap between raw satellite data and actionable ocean policy.
+
+---
+
+## 8 Sustainable Development Goals Powered by R
+
+These goals were selected because their monitoring and implementation rely on the high-resolution, reproducible data analysis that R excels at.
+
+| Goal | Focus Area | Impact of R Programming & Key Packages |
+| --- | --- | --- |
+| **SDG 1: No Poverty** | Economics | **`wbstats` & `ipumsr`:** Automates retrieval of global census and World Bank poverty data, allowing researchers to model local economic shocks and wealth distribution. |
+| **SDG 3: Good Health** | Epidemiology | **`epiflows` & `outbreaks`:** Used by the WHO and health ministries to model disease transmission and predict hospital resource needs during crises. |
+| **SDG 4: Quality Ed.** | Metrics | **`text2sdg`:** An ensemble tool that scans millions of academic papers or curricula to identify how research aligns with specific SDG targets. |
+| **SDG 5: Gender Equality** | Social Justice | **`gender` & `sdgdetector`:** Used to analyze labor datasets and corporate reporting to detect hidden pay gaps and gender-based disparities in leadership. |
+| **SDG 11: Sustainable Cities** | Infrastructure | **`osmdata` & `sf`:** Pulls OpenStreetMap data to calculate urban "walkability," public transport accessibility, and green space distribution. |
+| **SDG 13: Climate Action** | Environment | **`rNOMADS` & `tmap`:** Processes atmospheric climate models and satellite data to track carbon emissions and local environmental vulnerabilities. |
+| **SDG 14: Life Below Water** | **Marine Science** | **`gfwr` (Global Fishing Watch):** Directly interfaces with the GFW API to track vessel movements, identify illegal fishing (IUU), and monitor fishing effort in Marine Protected Areas (MPAs). |
+| **SDG 15: Life on Land** | Biodiversity | **`vegan` & `raster`:** Analyzes ecosystem diversity and tracks deforestation through satellite imagery, helping to protect terrestrial wildlife habitats. |
+
+---
+
+### Spotlight: R in Marine Science (`gfwr`)
+
+The **`gfwr`** package is a game-changer for **SDG 14 (Life Below Water)**. It acts as a bridge between the Global Fishing Watch’s massive dataset and local marine researchers.
+
+* **Vessel Tracking:** Researchers use `gfw_vessel_info()` to access history and identity for hundreds of thousands of ships.
+* **Encounter Detection:** The `get_event()` function identifies "encounters" at sea, which is crucial for detecting potential transshipment—a common way illegal fishing hides its catch.
+* **Reproducible Ocean Governance:** Because `gfwr` is open-source, any country—regardless of its budget for proprietary satellite software—can monitor its own waters and contribute to global transparency.
+
+### The "Bridge" Benefit
+
+* **For the R Community:** Working with `gfwr` and `text2sdg` gives developers a chance to work on "data for good" projects that have immediate, real-world consequences for the planet.
+* **For SDG Practitioners:** Moving from manual spreadsheets to an R-based workflow (`gfwr` + `ggplot2` + `Shiny`) allows for real-time monitoring of goals that were previously updated only once every few years.
+
+---
